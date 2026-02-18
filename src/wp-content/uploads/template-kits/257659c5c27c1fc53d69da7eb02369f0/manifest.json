@@ -1,0 +1,1241 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "AIPT-Elementor",
+    "page_builder": "elementor",
+    "kit_version": "1.1.1",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Form",
+            "screenshot": "screenshots\/contact-form.png",
+            "source": "templates\/contact-form.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt\/template-kit\/contact-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.png",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.png",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Solutions",
+            "screenshot": "screenshots\/our-solutions.png",
+            "source": "templates\/our-solutions.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt\/template-kit\/our-solutions\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Ai text completer",
+            "screenshot": "screenshots\/ai-text-completer.png",
+            "source": "templates\/ai-text-completer.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt\/template-kit\/ai-text-completer\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.png",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.png",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt\/template-kit\/blog\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Article",
+            "screenshot": "screenshots\/single-article.png",
+            "source": "templates\/single-article.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt\/template-kit\/single-article\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Team",
+            "screenshot": "screenshots\/our-team.png",
+            "source": "templates\/our-team.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt\/template-kit\/our-team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Member",
+            "screenshot": "screenshots\/single-member.png",
+            "source": "templates\/single-member.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt\/template-kit\/single-member\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing Plans",
+            "screenshot": "screenshots\/pricing-plans.png",
+            "source": "templates\/pricing-plans.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt\/template-kit\/pricing-plans\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.png",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/templatekits.modeltheme.com\/aipt\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "MT Addons for Elementor",
+            "version": "1.0.4",
+            "file": "mt-addons-for-elementor\/mt-addons-for-elementor.php",
+            "author": "Modeltheme"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.21.8",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.1.4",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor Header & Footer Builder",
+            "version": "1.6.34",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force, Nikhil Chavan"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.8.8",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        }
+    ],
+    "images": [
+        {
+            "filename": "Aipt-slide_IMG.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-slide_IMG.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 116601,
+            "dimensions": [
+                748,
+                772
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/metaverse-3d-icons-VN9N74Q"
+        },
+        {
+            "filename": "Aipt-slider1.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-slider1.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 39664,
+            "dimensions": [
+                587,
+                650
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/holographic-3d-shapes-collection-VANQUDD"
+        },
+        {
+            "filename": "Aipt-slider3.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-slider3.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 28532,
+            "dimensions": [
+                587,
+                650
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/holographic-3d-shapes-collection-VANQUDD"
+        },
+        {
+            "filename": "Aipt-slider2.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-slider2.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 54721,
+            "dimensions": [
+                587,
+                650
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/holographic-3d-shapes-collection-VANQUDD"
+        },
+        {
+            "filename": "Aipt-solutions1.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-solutions1.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 4717,
+            "dimensions": [
+                201,
+                180
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/icon\/learning_5712549"
+        },
+        {
+            "filename": "Aipt-solution2-1.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-solution2-1.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 4539,
+            "dimensions": [
+                250,
+                250
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/icon\/algorithm_5712833"
+        },
+        {
+            "filename": "Aipt-solution3.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-solution3.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 7615,
+            "dimensions": [
+                250,
+                250
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/icon\/eye-scan_5712723"
+        },
+        {
+            "filename": "Aipt-About_img.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-About_img-800x911.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 110574,
+            "dimensions": [
+                940,
+                1071
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Aipt-over_img.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-over_img-800x911.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 108826,
+            "dimensions": [
+                940,
+                1071
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/holographic-3d-shapes-collection-VANQUDD"
+        },
+        {
+            "filename": "Aipt-slider_serv4.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-slider_serv4-800x533.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 126424,
+            "dimensions": [
+                1400,
+                933
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/robot-bom-4QL6NSJ"
+        },
+        {
+            "filename": "Aipt-slider_serv-1.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-slider_serv-1.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 3070,
+            "dimensions": [
+                254,
+                254
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/fitness-icons-7T8FDKC"
+        },
+        {
+            "filename": "Aipt-slider_serv2.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-slider_serv2.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 2520,
+            "dimensions": [
+                254,
+                254
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/fitness-icons-7T8FDKC"
+        },
+        {
+            "filename": "Aipt-solution1.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-solution1.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-solutions.json",
+                    "name": "Our Solutions"
+                }
+            ],
+            "filesize": 6214,
+            "dimensions": [
+                201,
+                180
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/metaverse-3d-icons-VN9N74Q"
+        },
+        {
+            "filename": "Aipt-solution2.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-solution2.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-solutions.json",
+                    "name": "Our Solutions"
+                }
+            ],
+            "filesize": 8246,
+            "dimensions": [
+                201,
+                180
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/metaverse-3d-icons-VN9N74Q"
+        },
+        {
+            "filename": "Aipt-solution6.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-solution6.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-solutions.json",
+                    "name": "Our Solutions"
+                }
+            ],
+            "filesize": 10896,
+            "dimensions": [
+                201,
+                180
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/metaverse-3d-icons-VN9N74Q"
+        },
+        {
+            "filename": "Aipt-solution4.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-solution4.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-solutions.json",
+                    "name": "Our Solutions"
+                }
+            ],
+            "filesize": 7606,
+            "dimensions": [
+                201,
+                180
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/metaverse-3d-icons-VN9N74Q"
+        },
+        {
+            "filename": "Aipt-solution05-1.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-solution05-1.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-solutions.json",
+                    "name": "Our Solutions"
+                }
+            ],
+            "filesize": 10978,
+            "dimensions": [
+                201,
+                180
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/metaverse-3d-icons-VN9N74Q"
+        },
+        {
+            "filename": "aipt-bg1.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/aipt-bg1-800x389.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-solutions.json",
+                    "name": "Our Solutions"
+                },
+                {
+                    "source": "templates\/ai-text-completer.json",
+                    "name": "Ai text completer"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/single-member.json",
+                    "name": "Single Member"
+                },
+                {
+                    "source": "templates\/pricing-plans.json",
+                    "name": "Pricing Plans"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 7095,
+            "dimensions": [
+                1256,
+                610
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Screenshot-2023-11-23-123001.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Screenshot-2023-11-23-123001.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-solutions.json",
+                    "name": "Our Solutions"
+                },
+                {
+                    "source": "templates\/ai-text-completer.json",
+                    "name": "Ai text completer"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/single-member.json",
+                    "name": "Single Member"
+                },
+                {
+                    "source": "templates\/pricing-plans.json",
+                    "name": "Pricing Plans"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 9565,
+            "dimensions": [
+                330,
+                463
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Aipt-member1-1.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-member1-1-800x917.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-solutions.json",
+                    "name": "Our Solutions"
+                },
+                {
+                    "source": "templates\/ai-text-completer.json",
+                    "name": "Ai text completer"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/pricing-plans.json",
+                    "name": "Pricing Plans"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 78148,
+            "dimensions": [
+                872,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/robot-young-GGT4JBN"
+        },
+        {
+            "filename": "Aipt-member2.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-member2-800x917.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-solutions.json",
+                    "name": "Our Solutions"
+                },
+                {
+                    "source": "templates\/ai-text-completer.json",
+                    "name": "Ai text completer"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/pricing-plans.json",
+                    "name": "Pricing Plans"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 100375,
+            "dimensions": [
+                872,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/robot-bom-QXL8A3Q"
+        },
+        {
+            "filename": "Aipt-member3.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-member3-800x917.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-solutions.json",
+                    "name": "Our Solutions"
+                },
+                {
+                    "source": "templates\/ai-text-completer.json",
+                    "name": "Ai text completer"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/pricing-plans.json",
+                    "name": "Pricing Plans"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 97838,
+            "dimensions": [
+                872,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/robot-ali-FSPHPK2"
+        },
+        {
+            "filename": "Aipt-member4.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-member4-800x917.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-solutions.json",
+                    "name": "Our Solutions"
+                },
+                {
+                    "source": "templates\/ai-text-completer.json",
+                    "name": "Ai text completer"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/pricing-plans.json",
+                    "name": "Pricing Plans"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 108844,
+            "dimensions": [
+                872,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/robot-bom-ple-9S6XJFC"
+        },
+        {
+            "filename": "aipt-testimon.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/aipt-testimon-800x389.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 75598,
+            "dimensions": [
+                1256,
+                610
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/modern-tech-background-GP9BGKT"
+        },
+        {
+            "filename": "1326-2.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/12\/1326-2.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 901,
+            "dimensions": [
+                100,
+                12
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/security-technology-logo-LV99S39"
+        },
+        {
+            "filename": "ADUCATION-EPS-10-3.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/12\/ADUCATION-EPS-10-3.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 1358,
+            "dimensions": [
+                100,
+                15
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/a-letter-logo-AAKNSW"
+        },
+        {
+            "filename": "COLORDROP-EPS-10-3.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/12\/COLORDROP-EPS-10-3.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 1458,
+            "dimensions": [
+                100,
+                14
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/colorful-drop-logo-TTFWHC"
+        },
+        {
+            "filename": "PROTECTHOUSE-EPS-10-3.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/12\/PROTECTHOUSE-EPS-10-3.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 1572,
+            "dimensions": [
+                100,
+                14
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/house-protection-logo-DYUNFE"
+        },
+        {
+            "filename": "SAFHOUSE-EPS-10-3.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/12\/SAFHOUSE-EPS-10-3.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 1550,
+            "dimensions": [
+                100,
+                15
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/umbrella-house-logo-YX2S43H"
+        },
+        {
+            "filename": "TECHNOLOGY-EPS-10-3.png",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/12\/TECHNOLOGY-EPS-10-3.png?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 1416,
+            "dimensions": [
+                100,
+                16
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/computer-technologies-logo-S3UDDU"
+        },
+        {
+            "filename": "breadcumb_section.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/breadcumb_section-800x136.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/our-solutions.json",
+                    "name": "Our Solutions"
+                },
+                {
+                    "source": "templates\/ai-text-completer.json",
+                    "name": "Ai text completer"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-article.json",
+                    "name": "Single Article"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/single-member.json",
+                    "name": "Single Member"
+                },
+                {
+                    "source": "templates\/pricing-plans.json",
+                    "name": "Pricing Plans"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 15985,
+            "dimensions": [
+                1500,
+                255
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/cyborg-hand-finger-background-technology-of-artifi-4Y7QPCU"
+        },
+        {
+            "filename": "Aipt-single_solution1-1024x682-1.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-single_solution1-1024x682-1-800x533.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/ai-text-completer.json",
+                    "name": "Ai text completer"
+                }
+            ],
+            "filesize": 59366,
+            "dimensions": [
+                1024,
+                682
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/businessman-working-with-artificial-intelligence-FBMHFCM"
+        },
+        {
+            "filename": "aipt-medical-blog-3.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/aipt-medical-blog-3-800x533.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-article.json",
+                    "name": "Single Article"
+                }
+            ],
+            "filesize": 76527,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/ai-healthcare-checkup-and-black-man-with-glasses-f-Q38JBF3"
+        },
+        {
+            "filename": "aipt-medical-blog-2.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/aipt-medical-blog-2-800x533.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-article.json",
+                    "name": "Single Article"
+                }
+            ],
+            "filesize": 84849,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/woman-doctor-data-graphic-and-healthcare-employee--R2HWYCS"
+        },
+        {
+            "filename": "aipt-medical-blog-1.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/aipt-medical-blog-1-800x533.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-article.json",
+                    "name": "Single Article"
+                }
+            ],
+            "filesize": 110226,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/doctor-stethoscope-and-global-healthcare-medical-s-5FP46JE"
+        },
+        {
+            "filename": "ai-generator-images.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/12\/ai-generator-images-800x533.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-article.json",
+                    "name": "Single Article"
+                }
+            ],
+            "filesize": 76491,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/multiple-portraits-of-women-and-men-LXJ2NY9"
+        },
+        {
+            "filename": "aipt-profile-blog-1.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/aipt-profile-blog-1-800x533.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-article.json",
+                    "name": "Single Article"
+                }
+            ],
+            "filesize": 134498,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/no-face-image-of-male-hands-typing-on-keyboard-wri-HECCMKD"
+        },
+        {
+            "filename": "AiPT-post-28.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/AiPT-post-28-800x533.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/single-article.json",
+                    "name": "Single Article"
+                }
+            ],
+            "filesize": 108134,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/a-blue-and-pink-wave-bAsGj7yV7_8"
+        },
+        {
+            "filename": "ceo-aipt.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/12\/ceo-aipt-800x533.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/single-article.json",
+                    "name": "Single Article"
+                }
+            ],
+            "filesize": 132333,
+            "dimensions": [
+                1999,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/ceo-owner-leader-company-staff-member-portrait-pos-7QUQNSM"
+        },
+        {
+            "filename": "Aipt-member6.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-member6-800x917.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 181796,
+            "dimensions": [
+                1500,
+                1720
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/research-scientist-in-data-center-QSE2KJV"
+        },
+        {
+            "filename": "Aipt-member5.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-member5-800x917.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 153406,
+            "dimensions": [
+                1500,
+                1720
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/female-scientist-working-with-supercomputer-S7F9GET"
+        },
+        {
+            "filename": "Aipt-member8.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-member8-800x917.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 152682,
+            "dimensions": [
+                1500,
+                1720
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/female-technician-using-laptop-to-analyze-server-i-DT4MXLN"
+        },
+        {
+            "filename": "Aipt-member7.jpg",
+            "thumbnail_url": "https:\/\/templatekits.modeltheme.com\/aipt\/wp-content\/uploads\/2023\/11\/Aipt-member7-800x917.jpg?_t=1716904887",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/single-member.json",
+                    "name": "Single Member"
+                }
+            ],
+            "filesize": 218610,
+            "dimensions": [
+                1500,
+                1720
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/smiling-african-american-man-in-data-center-DFAJ664"
+        }
+    ]
+}
